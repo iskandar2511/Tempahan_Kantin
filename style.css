@@ -1,0 +1,28 @@
+body {
+    background-image: url(tamamo\ yes.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+.box {
+    width: 500px;
+                height: 180px;
+                padding: 30px;
+                top: 40%;
+                left: 20%;
+                justify-content: center;
+                position: relative;
+                border: 5px solid black; 
+                transform: translate(-50%, -0%);
+                background-color: white; 
+                border-radius: 10px;
+                display: grid;
+                
+}
+.header {
+    text-align: center;
+    color: yellowgreen;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
